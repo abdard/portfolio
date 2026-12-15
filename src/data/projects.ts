@@ -49,7 +49,7 @@ export const PROJECTS: PortfolioProject[] = [
       "Covered by Supertest integration tests verifying auth flows, cross-user 403 isolation, filtering, and pagination metadata.",
     ],
     stack: ["Node.js", "TypeScript", "Express", "Zod", "OpenAPI 3.0", "Vitest", "Supertest"],
-    repoUrl: "https://github.com/abdard",
+    repoUrl: "https://github.com/abdard/taskflow-api",
   },
 ];
 
